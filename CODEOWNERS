@@ -1,0 +1,8 @@
+# CODEOWNERS — owners for pipeline files.
+# Pipeline changes (.basecamp.yml, Makefile, bootstrap.sh, ci/) require review.
+# Team handle: @soccentric-sequoia/platform  (adjust if the org uses a different team).
+*                @soccentric-sequoia/platform
+/.basecamp.yml   @soccentric-sequoia/platform
+/Makefile        @soccentric-sequoia/platform
+/bootstrap.sh    @soccentric-sequoia/platform
+/ci/             @soccentric-sequoia/platform
